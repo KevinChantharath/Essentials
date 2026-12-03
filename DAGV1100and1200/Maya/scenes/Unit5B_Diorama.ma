@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: Unit5B_Diorama.ma
-//Last modified: Fri, Nov 06, 2026 06:50:20 PM
+//Last modified: Thu, Dec 03, 2026 04:19:48 PM
 //Codeset: 1252
 file -rdi 1 -ns "Tv" -rfn "TvRN" -op "v=0;" -typ "mayaAscii" "C:/GitHub/Essentials/DAGV1100and1200/Maya//scenes/Tv.ma";
 file -rdi 1 -ns "portrait" -rfn "portraitRN" -op "v=0;" -typ "mayaAscii" "C:/GitHub/Essentials/DAGV1100and1200/Maya//scenes/portrait.ma";
@@ -29,24 +29,25 @@ requires "stereoCamera" "10.0";
 requires -nodeType "aiOptions" -nodeType "aiAOVDriver" -nodeType "aiAOVFilter" -nodeType "aiAreaLight"
 		 -nodeType "aiImagerDenoiserOidn" "mtoa" "5.6.2";
 requires -nodeType "UsdDefaultSettings" -dataType "pxrUsdStageData" "mayaUsdPlugin" "0.37.0";
+requires "stereoCamera" "10.0";
 currentUnit -l centimeter -a degree -t film;
 fileInfo "application" "maya";
 fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
-fileInfo "osv" "Windows 11 Home v2009 (Build: 26200)";
-fileInfo "UUID" "EAAD07E7-4424-A635-9FE8-79BF0D76621B";
+fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
+fileInfo "UUID" "8BDE8D7E-42DB-F3FB-EBB3-538E8586CDC7";
 createNode transform -s -n "persp";
 	rename -uid "35B40CB2-4156-7BD6-D539-CF8BB6A7B86F";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" -40.286981116514362 19.71791859872247 30.221990661863778 ;
-	setAttr ".r" -type "double3" -18.000000000000533 -412.79999999826163 2.6303004777474504e-15 ;
+	setAttr ".t" -type "double3" -40.286981116511235 19.717918598721194 30.221990661861405 ;
+	setAttr ".r" -type "double3" -18.000000000000533 -412.79999999826168 2.6303004777474504e-15 ;
 	setAttr ".rpt" -type "double3" 2.6889980063786536e-16 -1.0211375205190081e-15 -1.9926080739793321e-15 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "68ACDF26-4882-DE75-A567-6BBDFCA0B540";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 47.614025398268637;
+	setAttr ".coi" 47.614025398264502;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -3390,7 +3391,7 @@ createNode UsdDefaultSettings -n "UsdDefaultRenderSettings";
 	setAttr ".asp" -type "string" "UsdDefaultRenderSettings,/Render/SceneRenderSettings";
 lockNode -l 1 ;
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "CD617AC1-4D5E-6C96-6A08-B2BE99CADA44";
+	rename -uid "872E59CB-488A-A177-A66E-71BAE57F7EA6";
 	setAttr -s 15 ".lnk";
 	setAttr -s 15 ".slnk";
 createNode UsdDefaultSettings -n "UsdDefaultRenderSettings1";
@@ -3400,11 +3401,11 @@ createNode UsdDefaultSettings -n "UsdDefaultRenderSettings1";
 	setAttr ".asp" -type "string" "UsdDefaultRenderSettings,/Render/SceneRenderSettings";
 lockNode -l 1 ;
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "96A16F29-4603-6C76-7220-B890AED0B31B";
+	rename -uid "A7B94F42-4F82-222A-2458-9F86E33D8094";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "0E85ADAE-4D66-DE2D-0C75-8399DF76D9F1";
+	rename -uid "C3A27505-4433-8FFF-5CB4-E78219772197";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "4FF02D24-49A7-AF96-E345-A3B35239C9FD";
+	rename -uid "3E12066C-4D13-342F-6084-4BB76C9A7BA7";
 	setAttr ".cdl" 5;
 	setAttr -s 7 ".dli[1:6]"  1 2 3 4 5 6;
 	setAttr -s 3 ".dli";
@@ -3412,7 +3413,7 @@ createNode displayLayer -n "defaultLayer";
 	rename -uid "1540B7D5-4EE1-8F14-51CA-71AF2916DF40";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "F42711D8-4D64-EAD7-65D3-0B8E41203024";
+	rename -uid "0E8F568D-4EAD-DDC8-1CAF-BC850FE476E3";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "CFB336B6-4D11-B68E-A068-69983877AB02";
 	setAttr ".g" yes;
@@ -3480,7 +3481,7 @@ createNode displayLayer -n "WallLyr";
 	setAttr ".do" 2;
 createNode reference -n "TvRN";
 	rename -uid "0A47A397-4F3E-C373-202A-71A8297C33F0";
-	setAttr ".fn[0]" -type "string" "C:/GitHub/Essentials/DAGV1100and1200/Maya//scenes/Tv.ma";
+	setAttr ".fn[0]" -type "string" "C:/GitHub/Essentials/DAGV1100and1200/Maya/scenes/Tv.ma";
 	setAttr ".phl[1]" 0;
 	setAttr ".ed" -type "dataReferenceEdits" 
 		"TvRN"
@@ -3495,7 +3496,7 @@ createNode reference -n "TvRN";
 		
 		2 "|Tv:Tv" "scalePivot" " -type \"double3\" 0 9.14651205330725148 -0.64466476440429332"
 		
-		2 "Tv:file1" "fileTextureName" " -type \"string\" \"C:/GitHub/Essentials/DAGV1100and1200/Maya//sourceimages/scene2_texture.png\""
+		2 "Tv:file1" "fileTextureName" " -type \"string\" \"C:/GitHub/Essentials/DAGV1100and1200/Maya/sourceimages/scene2_texture.png\""
 		
 		2 "Tv:file1" "colorSpace" " -type \"string\" \"sRGB Encoded Rec.709 (sRGB)\""
 		
@@ -3507,7 +3508,7 @@ createNode reference -n "TvRN";
 lockNode -l 1 ;
 createNode reference -n "portraitRN";
 	rename -uid "E8154581-4672-BA2C-2663-F98FF88FA9F5";
-	setAttr ".fn[0]" -type "string" "C:/GitHub/Essentials/DAGV1100and1200/Maya//scenes/portrait.ma";
+	setAttr ".fn[0]" -type "string" "C:/GitHub/Essentials/DAGV1100and1200/Maya/scenes/portrait.ma";
 	setAttr -s 11 ".phl";
 	setAttr ".phl[1]" 0;
 	setAttr ".phl[2]" 0;
@@ -3578,7 +3579,7 @@ createNode reference -n "portraitRN";
 lockNode -l 1 ;
 createNode reference -n "StoolRN";
 	rename -uid "C431E539-4F0E-049A-0B6E-5F9513FAD88B";
-	setAttr ".fn[0]" -type "string" "C:/GitHub/Essentials/DAGV1100and1200/Maya//scenes/Stool.ma";
+	setAttr ".fn[0]" -type "string" "C:/GitHub/Essentials/DAGV1100and1200/Maya/scenes/Stool.ma";
 	setAttr -s 12 ".phl";
 	setAttr ".phl[1]" 0;
 	setAttr ".phl[2]" 0;
@@ -3647,17 +3648,17 @@ createNode reference -n "StoolRN";
 		2 "Stool:groupParts4" "inputRemoveComponent" " -type \"componentList\" 1 \"f[0:49]\""
 		
 		2 "Stool:groupParts4" "groupId" " 137"
+		3 "Stool:groupId10.message" ":initialShadingGroup.groupNodes" "-na"
 		3 "Stool:groupId9.groupId" "Stool:groupParts1.groupId" ""
-		3 "Stool:polyTweakUV4.output" "|Stool:Stool|Stool:polySurface2|Stool:polySurfaceShape3.inMesh" 
+		3 "Stool:groupId12.groupId" "Stool:groupParts4.groupId" ""
+		3 "Stool:polyTweakUV8.output" "|Stool:Stool|Stool:polySurface3|Stool:polySurfaceShape4.inMesh" 
 		""
-		3 "Stool:groupId9.groupId" "|Stool:Stool|Stool:polySurface2|Stool:polySurfaceShape3.instObjGroups.objectGroups[0].objectGroupId" 
+		3 "Stool:groupId10.groupId" "|Stool:Stool|Stool:polySurface3|Stool:polySurfaceShape4.instObjGroups.objectGroups[0].objectGroupId" 
 		""
-		3 ":initialShadingGroup.memberWireframeColor" "|Stool:Stool|Stool:polySurface2|Stool:polySurfaceShape3.instObjGroups.objectGroups[0].objectGrpColor" 
+		3 ":initialShadingGroup.memberWireframeColor" "|Stool:Stool|Stool:polySurface3|Stool:polySurfaceShape4.instObjGroups.objectGroups[0].objectGrpColor" 
 		""
-		3 "|Stool:Stool|Stool:polySurface2|Stool:polySurfaceShape3.instObjGroups.objectGroups[0]" 
+		3 "|Stool:Stool|Stool:polySurface3|Stool:polySurfaceShape4.instObjGroups.objectGroups[0]" 
 		":initialShadingGroup.dagSetMembers" "-na"
-		3 "Stool:groupId12.message" ":initialShadingGroup.groupNodes" "-na"
-		3 "Stool:file1.message" ":initialMaterialInfo.texture" "-na"
 		3 "Stool:polyTweakUV11.output" "|Stool:Stool|Stool:polySurface1|Stool:polySurfaceShape2.inMesh" 
 		""
 		3 "Stool:groupId11.groupId" "|Stool:Stool|Stool:polySurface1|Stool:polySurfaceShape2.instObjGroups.objectGroups[0].objectGroupId" 
@@ -3666,8 +3667,20 @@ createNode reference -n "StoolRN";
 		""
 		3 "|Stool:Stool|Stool:polySurface1|Stool:polySurfaceShape2.instObjGroups.objectGroups[0]" 
 		":initialShadingGroup.dagSetMembers" "-na"
+		3 "Stool:groupId11.groupId" "Stool:groupParts3.groupId" ""
+		3 "Stool:file1.message" ":initialMaterialInfo.texture" "-na"
+		3 "Stool:polyTweakUV4.output" "|Stool:Stool|Stool:polySurface2|Stool:polySurfaceShape3.inMesh" 
+		""
+		3 "Stool:groupId9.groupId" "|Stool:Stool|Stool:polySurface2|Stool:polySurfaceShape3.instObjGroups.objectGroups[0].objectGroupId" 
+		""
+		3 ":initialShadingGroup.memberWireframeColor" "|Stool:Stool|Stool:polySurface2|Stool:polySurfaceShape3.instObjGroups.objectGroups[0].objectGrpColor" 
+		""
+		3 "|Stool:Stool|Stool:polySurface2|Stool:polySurfaceShape3.instObjGroups.objectGroups[0]" 
+		":initialShadingGroup.dagSetMembers" "-na"
+		3 "Stool:groupId11.message" ":initialShadingGroup.groupNodes" "-na"
 		3 "Stool:groupId10.groupId" "Stool:groupParts2.groupId" ""
-		3 "Stool:groupId12.groupId" "Stool:groupParts4.groupId" ""
+		3 "Stool:groupId9.message" ":initialShadingGroup.groupNodes" "-na"
+		3 "Stool:groupId12.message" ":initialShadingGroup.groupNodes" "-na"
 		3 "Stool:polyTweakUV34.output" "|Stool:Stool|Stool:polySurface4|Stool:polySurfaceShape5.inMesh" 
 		""
 		3 "Stool:groupId12.groupId" "|Stool:Stool|Stool:polySurface4|Stool:polySurfaceShape5.instObjGroups.objectGroups[0].objectGroupId" 
@@ -3675,18 +3688,6 @@ createNode reference -n "StoolRN";
 		3 ":initialShadingGroup.memberWireframeColor" "|Stool:Stool|Stool:polySurface4|Stool:polySurfaceShape5.instObjGroups.objectGroups[0].objectGrpColor" 
 		""
 		3 "|Stool:Stool|Stool:polySurface4|Stool:polySurfaceShape5.instObjGroups.objectGroups[0]" 
-		":initialShadingGroup.dagSetMembers" "-na"
-		3 "Stool:groupId11.message" ":initialShadingGroup.groupNodes" "-na"
-		3 "Stool:groupId9.message" ":initialShadingGroup.groupNodes" "-na"
-		3 "Stool:groupId11.groupId" "Stool:groupParts3.groupId" ""
-		3 "Stool:groupId10.message" ":initialShadingGroup.groupNodes" "-na"
-		3 "Stool:polyTweakUV8.output" "|Stool:Stool|Stool:polySurface3|Stool:polySurfaceShape4.inMesh" 
-		""
-		3 "Stool:groupId10.groupId" "|Stool:Stool|Stool:polySurface3|Stool:polySurfaceShape4.instObjGroups.objectGroups[0].objectGroupId" 
-		""
-		3 ":initialShadingGroup.memberWireframeColor" "|Stool:Stool|Stool:polySurface3|Stool:polySurfaceShape4.instObjGroups.objectGroups[0].objectGrpColor" 
-		""
-		3 "|Stool:Stool|Stool:polySurface3|Stool:polySurfaceShape4.instObjGroups.objectGroups[0]" 
 		":initialShadingGroup.dagSetMembers" "-na"
 		5 4 "StoolRN" "|Stool:Stool|Stool:polySurface1|Stool:polySurfaceShape2.inMesh" 
 		"StoolRN.placeHolderList[1]" ""
@@ -3716,7 +3717,7 @@ createNode reference -n "StoolRN";
 lockNode -l 1 ;
 createNode reference -n "Sofa2RN";
 	rename -uid "B466BEB2-4A91-878A-55E5-75BFDBB8F8BD";
-	setAttr ".fn[0]" -type "string" "C:/GitHub/Essentials/DAGV1100and1200/Maya//scenes/Sofa2.ma";
+	setAttr ".fn[0]" -type "string" "C:/GitHub/Essentials/DAGV1100and1200/Maya/scenes/Sofa2.ma";
 	setAttr ".phl[1]" 0;
 	setAttr ".ed" -type "dataReferenceEdits" 
 		"Sofa2RN"
@@ -3863,7 +3864,7 @@ createNode reference -n "Sofa2RN";
 		+ " 0.65167463000000003 -0.57186203999999996 -0.75736528999999997 -0.57186216000000001 -0.82304542999999997 -0.50617975000000004 0.58599471999999997 -0.50617957000000002 0.65167498999999995 -0.50618183999999999 -0.82304566999999995 -0.50618171999999995 -0.75736541000000002 -0.38024855000000002 -0.75736541000000002 -0.38024734999999998 0.58599555000000003 -0.44592767999999999 0.58599555000000003 -0.44592886999999998 -0.75736528999999997 -0.50618249000000004 -1.61253285000000002 -0.50618231000000002 -2.95589184999999999 -0.50618207000000004 -3.02157330499999999 -0.44593 -3.02157330499999999 -0.38721019000000001 -1.61253285000000002 -0.38720875999999999 -1.54685259000000008 -0.38720870000000002 -3.02157282800000004 -0.38720870000000002 -2.95589184999999999 -0.35421090999999999 -1.59185898000000003 -0.35420984 -1.56752490999999994 -0.35421097000000001 -3.00089931487999984 -0.35421037999999999 -2.97656608 -0.38720977000000001 -0.82304555000000001 -0.38720977000000001 -0.75736541000000002 -0.38720703000000001 0.585995"
 		+ "55000000003 -0.38720715 0.65167593999999995 -0.35420984 -0.80237210000000003 -0.35420984 -0.77803928 -0.35420774999999999 0.60666847000000002 -0.35420763 0.63100255000000005 -0.23817932999999999 -1.41546798000000007 -0.29690111000000002 -1.41548311999999998 -0.32989436 -1.43616604999999997 -0.32988673000000002 -1.4604995300000001 -0.23815971999999999 1.24411904999999989 -0.29688018999999999 1.24411904999999989 -0.32987993999999998 1.28912603999999997 -0.32987939999999999 1.26479268 -0.23818323 -0.95443588000000001 -0.29690506999999999 -0.95442086000000004 -0.32988983 -0.9094044 -0.32989826999999999 -0.93373746000000002 -0.23815668000000001 0.78304309000000005 -0.29687846000000001 0.78304249000000004 -0.32987689999999997 0.76236904000000005 -0.32987582999999998 0.73803507999999995 -0.31999558 -0.75736541000000002 -0.31999527999999999 0.58599531999999999 -0.31999981 -2.95589184999999999 -0.31999688999999998 -1.61253262000000008"
 		)
-		2 "Sofa2:file2" "fileTextureName" " -type \"string\" \"C:/GitHub/Essentials/DAGV1100and1200/Maya//sourceimages/scene2_texture.png\""
+		2 "Sofa2:file2" "fileTextureName" " -type \"string\" \"C:/GitHub/Essentials/DAGV1100and1200/Maya/sourceimages/scene2_texture.png\""
 		
 		2 "Sofa2:file2" "colorSpace" " -type \"string\" \"sRGB Encoded Rec.709 (sRGB)\""
 		
@@ -3878,7 +3879,7 @@ createNode reference -n "Sofa2RN";
 lockNode -l 1 ;
 createNode reference -n "PlantRN";
 	rename -uid "D52FA532-439E-C152-EDF2-EDA3997E4DAC";
-	setAttr ".fn[0]" -type "string" "C:/GitHub/Essentials/DAGV1100and1200/Maya//scenes/Plant.ma";
+	setAttr ".fn[0]" -type "string" "C:/GitHub/Essentials/DAGV1100and1200/Maya/scenes/Plant.ma";
 	setAttr -s 27 ".phl";
 	setAttr ".phl[1]" 0;
 	setAttr ".phl[2]" 0;
@@ -3995,33 +3996,33 @@ createNode reference -n "PlantRN";
 		
 		2 "|Plant:Dirt|Plant:DirtShape" "uvSet[0].uvSetName" " -type \"string\" \"map1\""
 		
+		3 "|Plant:leaf3|Plant:leaf3Shape.instObjGroups" ":initialShadingGroup.dagSetMembers" 
+		"-na"
+		3 "Plant:polyLayoutUV5.output" "|Plant:leaf3|Plant:leaf3Shape.inMesh" ""
+		3 "Plant:polyLayoutUV9.output" "|Plant:Dirt|Plant:DirtShape.inMesh" ""
 		3 "|Plant:leaf4|Plant:leaf4Shape.instObjGroups" ":initialShadingGroup.dagSetMembers" 
 		"-na"
 		3 "Plant:polyLayoutUV7.output" "|Plant:leaf4|Plant:leaf4Shape.inMesh" ""
 		3 "Plant:polyTweakUV48.uvTweak[0]" "|Plant:leaf4|Plant:leaf4Shape.uvSet[0].uvSetTweakLocation" 
 		""
-		3 "|Plant:leaf2|Plant:leaf2Shape.instObjGroups" ":initialShadingGroup.dagSetMembers" 
-		"-na"
-		3 "Plant:polyLayoutUV4.output" "|Plant:leaf2|Plant:leaf2Shape.inMesh" ""
-		3 "Plant:polyTweakUV45.uvTweak[0]" "|Plant:leaf2|Plant:leaf2Shape.uvSet[0].uvSetTweakLocation" 
-		""
-		3 "Plant:polyLayoutUV9.output" "|Plant:Dirt|Plant:DirtShape.inMesh" ""
-		3 "|Plant:leaf1|Plant:leaf1Shape.instObjGroups" ":initialShadingGroup.dagSetMembers" 
-		"-na"
-		3 "Plant:polyLayoutUV6.output" "|Plant:leaf1|Plant:leaf1Shape.inMesh" ""
-		3 "Plant:polyTweakUV51.uvTweak[0]" "|Plant:leaf1|Plant:leaf1Shape.uvSet[0].uvSetTweakLocation" 
-		""
-		3 "|Plant:leaf5|Plant:leaf5Shape.instObjGroups" ":initialShadingGroup.dagSetMembers" 
-		"-na"
-		3 "Plant:polyLayoutUV3.output" "|Plant:leaf5|Plant:leaf5Shape.inMesh" ""
 		3 "|Plant:Pot|Plant:PotShape.instObjGroups" ":initialShadingGroup.dagSetMembers" 
 		"-na"
 		3 "Plant:polyLayoutUV8.output" "|Plant:Pot|Plant:PotShape.inMesh" ""
 		3 "Plant:polyTweakUV42.uvTweak[0]" "|Plant:Pot|Plant:PotShape.uvSet[0].uvSetTweakLocation" 
 		""
-		3 "|Plant:leaf3|Plant:leaf3Shape.instObjGroups" ":initialShadingGroup.dagSetMembers" 
+		3 "|Plant:leaf5|Plant:leaf5Shape.instObjGroups" ":initialShadingGroup.dagSetMembers" 
 		"-na"
-		3 "Plant:polyLayoutUV5.output" "|Plant:leaf3|Plant:leaf3Shape.inMesh" ""
+		3 "Plant:polyLayoutUV3.output" "|Plant:leaf5|Plant:leaf5Shape.inMesh" ""
+		3 "|Plant:leaf2|Plant:leaf2Shape.instObjGroups" ":initialShadingGroup.dagSetMembers" 
+		"-na"
+		3 "Plant:polyLayoutUV4.output" "|Plant:leaf2|Plant:leaf2Shape.inMesh" ""
+		3 "Plant:polyTweakUV45.uvTweak[0]" "|Plant:leaf2|Plant:leaf2Shape.uvSet[0].uvSetTweakLocation" 
+		""
+		3 "|Plant:leaf1|Plant:leaf1Shape.instObjGroups" ":initialShadingGroup.dagSetMembers" 
+		"-na"
+		3 "Plant:polyLayoutUV6.output" "|Plant:leaf1|Plant:leaf1Shape.inMesh" ""
+		3 "Plant:polyTweakUV51.uvTweak[0]" "|Plant:leaf1|Plant:leaf1Shape.uvSet[0].uvSetTweakLocation" 
+		""
 		5 4 "PlantRN" "|Plant:Pot|Plant:PotShape.inMesh" "PlantRN.placeHolderList[1]" 
 		""
 		5 4 "PlantRN" "|Plant:Pot|Plant:PotShape.uvSet[0].uvSetTweakLocation" 
@@ -4080,7 +4081,7 @@ createNode reference -n "PlantRN";
 lockNode -l 1 ;
 createNode reference -n "FireplaceRN";
 	rename -uid "C1D382AB-45D8-9AD1-BCB1-EA9DB60A3B7C";
-	setAttr ".fn[0]" -type "string" "C:/GitHub/Essentials/DAGV1100and1200/Maya//scenes/Fireplace.ma";
+	setAttr ".fn[0]" -type "string" "C:/GitHub/Essentials/DAGV1100and1200/Maya/scenes/Fireplace.ma";
 	setAttr -s 9 ".phl";
 	setAttr ".phl[1]" 0;
 	setAttr ".phl[2]" 0;
@@ -4161,9 +4162,9 @@ createNode reference -n "FireplaceRN";
 		2 "Fireplace:groupParts2" "inputRemoveComponent" " -type \"componentList\" 8 \"f[0:5]\" \"f[10:16]\" \"f[20:24]\" \"f[28:32]\" \"f[36:110]\" \"f[116:130]\" \"f[136:150]\" \"f[156:213]\""
 		
 		2 "Fireplace:groupParts2" "groupId" " 142"
-		3 "Fireplace:groupId2.message" ":initialShadingGroup.groupNodes" "-na"
-		3 "Fireplace:groupId1.message" ":initialShadingGroup.groupNodes" "-na"
-		3 "Fireplace:groupId1.groupId" "Fireplace:groupParts1.groupId" ""
+		3 "Fireplace:groupId2.groupId" "Fireplace:groupParts2.groupId" ""
+		3 "|Fireplace:Mantle|Fireplace:MantleShape.instObjGroups" ":initialShadingGroup.dagSetMembers" 
+		"-na"
 		3 "Fireplace:groupId1.groupId" "|Fireplace:Fireplace|Fireplace:FireplaceShape.instObjGroups.objectGroups[0].objectGroupId" 
 		""
 		3 ":initialShadingGroup.memberWireframeColor" "|Fireplace:Fireplace|Fireplace:FireplaceShape.instObjGroups.objectGroups[0].objectGrpColor" 
@@ -4180,9 +4181,9 @@ createNode reference -n "FireplaceRN";
 		""
 		3 "Fireplace:polyTweakUV18.uvTweak[0]" "|Fireplace:Fireplace|Fireplace:FireplaceShape.uvSet[0].uvSetTweakLocation" 
 		""
-		3 "|Fireplace:Mantle|Fireplace:MantleShape.instObjGroups" ":initialShadingGroup.dagSetMembers" 
-		"-na"
-		3 "Fireplace:groupId2.groupId" "Fireplace:groupParts2.groupId" ""
+		3 "Fireplace:groupId2.message" ":initialShadingGroup.groupNodes" "-na"
+		3 "Fireplace:groupId1.message" ":initialShadingGroup.groupNodes" "-na"
+		3 "Fireplace:groupId1.groupId" "Fireplace:groupParts1.groupId" ""
 		3 "|Fireplace:Hearth|Fireplace:HearthShape.instObjGroups" ":initialShadingGroup.dagSetMembers" 
 		"-na"
 		3 "Fireplace:polyLayoutUV4.output" "|Fireplace:Hearth|Fireplace:HearthShape.inMesh" 
@@ -4211,7 +4212,7 @@ createNode reference -n "FireplaceRN";
 lockNode -l 1 ;
 createNode reference -n "CandleRN";
 	rename -uid "D51EA78D-488A-327E-8FBB-3692FBDAB656";
-	setAttr ".fn[0]" -type "string" "C:/GitHub/Essentials/DAGV1100and1200/Maya//scenes/Candle.ma";
+	setAttr ".fn[0]" -type "string" "C:/GitHub/Essentials/DAGV1100and1200/Maya/scenes/Candle.ma";
 	setAttr -s 4 ".phl";
 	setAttr ".phl[1]" 0;
 	setAttr ".phl[2]" 0;
@@ -4261,7 +4262,7 @@ createNode materialInfo -n "materialInfo1";
 	rename -uid "FC56AD7A-4E32-81A0-0CE9-149A1460C778";
 createNode reference -n "GameboyRN";
 	rename -uid "1AFCB055-4977-3A78-DC9A-E881ECEED7D7";
-	setAttr ".fn[0]" -type "string" "C:/GitHub/Essentials/DAGV1100and1200/Maya//scenes/Gameboy.ma";
+	setAttr ".fn[0]" -type "string" "C:/GitHub/Essentials/DAGV1100and1200/Maya/scenes/Gameboy.ma";
 	setAttr ".ed" -type "dataReferenceEdits" 
 		"GameboyRN"
 		"GameboyRN" 0
@@ -4348,7 +4349,7 @@ createNode reference -n "GameboyRN";
 lockNode -l 1 ;
 createNode reference -n "BookRN";
 	rename -uid "7AED5506-464F-161F-EC20-B3BC0D193409";
-	setAttr ".fn[0]" -type "string" "C:/GitHub/Essentials/DAGV1100and1200/Maya//scenes/Book.ma";
+	setAttr ".fn[0]" -type "string" "C:/GitHub/Essentials/DAGV1100and1200/Maya/scenes/Book.ma";
 	setAttr ".ed" -type "dataReferenceEdits" 
 		"BookRN"
 		"BookRN" 0
@@ -4431,11 +4432,6 @@ createNode reference -n "Coffee_TableRN";
 		2 "Coffee_Table:groupParts1" "inputRemoveComponent" " -type \"componentList\" 1 \"f[0:23]\""
 		
 		2 "Coffee_Table:groupParts1" "groupId" " 145"
-		3 "Coffee_Table:polyLayoutUV4.output" "|Coffee_Table:Coffee_Table_Base|Coffee_Table:Coffee_Table_BaseShape.inMesh" 
-		""
-		3 "|Coffee_Table:Coffee_Table_Base|Coffee_Table:Coffee_Table_BaseShape.instObjGroups" 
-		":initialShadingGroup.dagSetMembers" "-na"
-		3 "Coffee_Table:groupId1.groupId" "Coffee_Table:groupParts1.groupId" ""
 		3 "Coffee_Table:polyTweakUV58.output" "|Coffee_Table:Table_Boards|Coffee_Table:Table_BoardsShape.inMesh" 
 		""
 		3 "Coffee_Table:groupId1.groupId" "|Coffee_Table:Table_Boards|Coffee_Table:Table_BoardsShape.instObjGroups.objectGroups[0].objectGroupId" 
@@ -4446,6 +4442,11 @@ createNode reference -n "Coffee_TableRN";
 		":initialShadingGroup.dagSetMembers" "-na"
 		3 "Coffee_Table:groupId1.message" ":initialShadingGroup.groupNodes" "-na"
 		
+		3 "Coffee_Table:groupId1.groupId" "Coffee_Table:groupParts1.groupId" ""
+		3 "Coffee_Table:polyLayoutUV4.output" "|Coffee_Table:Coffee_Table_Base|Coffee_Table:Coffee_Table_BaseShape.inMesh" 
+		""
+		3 "|Coffee_Table:Coffee_Table_Base|Coffee_Table:Coffee_Table_BaseShape.instObjGroups" 
+		":initialShadingGroup.dagSetMembers" "-na"
 		5 4 "Coffee_TableRN" "|Coffee_Table:Coffee_Table_Base|Coffee_Table:Coffee_Table_BaseShape.inMesh" 
 		"Coffee_TableRN.placeHolderList[1]" ""
 		5 3 "Coffee_TableRN" "|Coffee_Table:Coffee_Table_Base|Coffee_Table:Coffee_Table_BaseShape.instObjGroups" 
