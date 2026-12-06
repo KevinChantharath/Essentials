@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: Final_VRoom_Model.ma
-//Last modified: Sat, Dec 05, 2026 10:14:11 PM
+//Last modified: Sat, Dec 05, 2026 10:25:50 PM
 //Codeset: 1252
 file -rdi 1 -ns "Final_Bed" -rfn "Final_BedRN" -op "v=0;" -typ "mayaAscii" "C:/GitHub/Essentials/DAGV1100and1200/Final_Room_Model/scenes/Final_Bed.ma";
 file -rdi 1 -ns "Plant" -rfn "PlantRN" -op "v=0;" -typ "mayaAscii" "C:/GitHub/Essentials/DAGV1100and1200/Final_Room_Model/scenes/Plant.ma";
@@ -16,18 +16,18 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "E86B4A7E-4E77-FD94-EA8F-ED903A2056B6";
+fileInfo "UUID" "AD8F0FA1-4E60-64DC-341E-2FBF8012AA9D";
 createNode transform -s -n "persp";
 	rename -uid "F70C4F91-44DE-53B5-DC8D-F1BCBA5721FA";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 4.9677836164713352 19.713292872393616 26.010589935428946 ;
-	setAttr ".r" -type "double3" 337.80000000804034 3244.3999999989319 5.9811680118388461e-16 ;
+	setAttr ".t" -type "double3" 22.880328811757217 20.242386577841785 45.831558009827688 ;
+	setAttr ".r" -type "double3" 344.40000000795339 3268.3999999986668 0 ;
 	setAttr ".rpt" -type "double3" -4.9556487937037636e-18 -1.3795998663657173e-16 -4.8244551332672564e-17 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "F90F3AD6-4BB9-AE45-64D2-F8B145828999";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 42.783049990067077;
+	setAttr ".coi" 65.750315319664537;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
