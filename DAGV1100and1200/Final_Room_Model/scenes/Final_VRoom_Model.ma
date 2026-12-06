@@ -1,9 +1,11 @@
 //Maya ASCII 2027 scene
 //Name: Final_VRoom_Model.ma
-//Last modified: Sat, Dec 05, 2026 08:56:14 PM
+//Last modified: Sat, Dec 05, 2026 09:35:44 PM
 //Codeset: 1252
 file -rdi 1 -ns "Final_Bed" -rfn "Final_BedRN" -op "v=0;" -typ "mayaAscii" "C:/GitHub/Essentials/DAGV1100and1200/Final_Room_Model/scenes/Final_Bed.ma";
+file -rdi 1 -ns "Plant" -rfn "PlantRN" -op "v=0;" -typ "mayaAscii" "C:/GitHub/Essentials/DAGV1100and1200/Final_Room_Model/scenes/Plant.ma";
 file -r -ns "Final_Bed" -dr 1 -rfn "Final_BedRN" -op "v=0;" -typ "mayaAscii" "C:/GitHub/Essentials/DAGV1100and1200/Final_Room_Model/scenes/Final_Bed.ma";
+file -r -ns "Plant" -dr 1 -rfn "PlantRN" -op "v=0;" -typ "mayaAscii" "C:/GitHub/Essentials/DAGV1100and1200/Final_Room_Model/scenes/Plant.ma";
 requires maya "2027";
 requires -nodeType "aiOptions" -nodeType "aiAOVDriver" -nodeType "aiAOVFilter" -nodeType "aiImagerDenoiserOidn"
 		 "mtoa" "5.6.2";
@@ -14,18 +16,18 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "83B21FCA-4821-E91D-5606-A78A6086C327";
+fileInfo "UUID" "FE9012DF-4C46-99D6-2B3B-6585FFA08DCC";
 createNode transform -s -n "persp";
 	rename -uid "F70C4F91-44DE-53B5-DC8D-F1BCBA5721FA";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 12.020684181291839 18.596947685513918 42.319096020112553 ;
-	setAttr ".r" -type "double3" -15.599999999999774 1817.5999999971148 -4.1709318881303734e-16 ;
+	setAttr ".t" -type "double3" 6.4267527750587794 27.398669604067241 50.437108317198479 ;
+	setAttr ".r" -type "double3" -21.6 1805.9999999964982 1.9987962911222037e-16 ;
 	setAttr ".rpt" -type "double3" -4.9556487937037636e-18 -1.3795998663657173e-16 -4.8244551332672564e-17 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "F90F3AD6-4BB9-AE45-64D2-F8B145828999";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 47.22122867253993;
+	setAttr ".coi" 58.539678363353616;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -10184,7 +10186,7 @@ createNode mesh -n "BookShape" -p "Book";
 	setAttr ".cdvm[0]"  0 1 1;
 	setAttr ".dr" 1;
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "F3D4F901-4C3B-CD5D-1192-8691A1223D92";
+	rename -uid "990C8B9B-4769-BD08-6BBB-BDB647ED9954";
 	setAttr -s 4 ".lnk";
 	setAttr -s 4 ".slnk";
 createNode UsdDefaultSettings -n "UsdDefaultRenderSettings";
@@ -10194,11 +10196,11 @@ createNode UsdDefaultSettings -n "UsdDefaultRenderSettings";
 	setAttr ".asp" -type "string" "UsdDefaultRenderSettings,/Render/SceneRenderSettings";
 lockNode -l 1 ;
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "6DB89ABF-46F8-469A-511E-6D864058CDD3";
+	rename -uid "DB0C4252-4316-0049-F278-BF86A8CBFC9D";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "9A83920B-4402-4BFE-0CC5-44A2B87ADDE5";
+	rename -uid "D1CCD9AB-4175-178E-2C57-1381B2E8F172";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "5205B6DF-47FE-F33C-A35D-83BA9E471C62";
+	rename -uid "22DB7A05-407E-73E5-1BCF-F8B430A9ED61";
 	setAttr ".cdl" 2;
 	setAttr -s 3 ".dli[1:2]"  1 2;
 	setAttr -s 3 ".dli";
@@ -10206,7 +10208,7 @@ createNode displayLayer -n "defaultLayer";
 	rename -uid "870499EA-4E70-4677-A8AE-568B46C524F1";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "7B592F02-4E7E-EF8A-12E8-05B0FE347E5C";
+	rename -uid "6D127776-4095-9417-D05E-4A98E369847D";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "BA7217E2-4F90-52AB-0ED7-DE910A1A8638";
 	setAttr ".g" yes;
@@ -10527,7 +10529,7 @@ createNode reference -n "Final_BedRN";
 	setAttr ".ed" -type "dataReferenceEdits" 
 		"Final_BedRN"
 		"Final_BedRN" 0
-		"Final_BedRN" 13198
+		"Final_BedRN" 13197
 		0 "|Final_Bed:Pillow1" "|Bed" "-s -r "
 		0 "|Final_Bed:Pillow" "|Bed" "-s -r "
 		0 "|Final_Bed:Blanket" "|Bed" "-s -r "
@@ -37305,8 +37307,6 @@ createNode reference -n "Final_BedRN";
 		
 		2 "|Bed|Final_Bed:Blanket|Final_Bed:outputCloth1" "pnts[13120]" " -type \"float3\" -0.46821900999999999 -0.043806381999999998 -0.48056480000000001"
 		
-		2 "|Bed|Final_Bed:Blanket|Final_Bed:outputCloth1" "pnts[13121]" " -type \"float3\" -0.46821900999999999 -0.043806378 -0.48044065000000002"
-		
 		2 "|Bed|Final_Bed:Blanket|Final_Bed:outputCloth1" "pnts[13121]" " -type \"float3\" 0 0 0"
 		
 		2 "|Bed|Final_Bed:Pillow|Final_Bed:PillowShape" "pt[0:161]" (" -s 162 -type \"float3\" 2.137042 2.54342820000000014 -7.53874639999999996 2.137042 2.54342820000000014 -11.891718 -1.27603280000000008 3.68617339999999993 -11.891718 -1.27603280000000008 3.68617339999999993 -7.53874639999999996 2.137042 2.54342820000000014 -9.71523 -1.2677292 3.70233990000000013 -9.71523 0.26344830000000002 2.6198914000000002 -9.74351979999999962 0.43465640999999999 3.12288450000000006 -7.549139 2.137042 2.54342820000000014 -8.41558359999999972 0.28060629999999998 2.6702998 -8.40475939999999966 1.13179910000000006 2.38057160000000012 -8.40475939999999966 1.28584919999999991 2.83315630000000018 -7.549139 1.65193279999999998 2.3846430999999999 -8.40845780000000076 1.71144570000000007 2.6882925000000002 -7.549139 2.137042 2.54342820000000014 -7.98235649999999985 1.67319480000000009 2.4906104 -7.97826 1.18531359999999997 2.537792 -7.97603419999999996 0.68590772 2.5087461000000002 -8.40427970000000002 0.86025286000000001 2.97802070000000008 -7.549139 0.74630403999999995 2.6716842999999999 -7.975747"
@@ -37393,28 +37393,16 @@ createNode polyExtrudeFace -n "polyExtrudeFace4";
 createNode polyTweak -n "polyTweak3";
 	rename -uid "238CCC3A-4109-BE22-150E-7EB5F3F922C1";
 	setAttr ".uopa" yes;
-	setAttr -s 24 ".tk";
-	setAttr ".tk[41]" -type "float3" -0.10568917 4.8572257e-17 0.034340356 ;
-	setAttr ".tk[42]" -type "float3" -0.089905322 4.8572257e-17 0.065320224 ;
-	setAttr ".tk[43]" -type "float3" -1.3247337e-08 4.8572257e-17 -5.298935e-08 ;
-	setAttr ".tk[44]" -type "float3" -0.065320611 4.8572257e-17 0.089905262 ;
-	setAttr ".tk[45]" -type "float3" -0.034340244 4.8572257e-17 0.10568887 ;
-	setAttr ".tk[46]" -type "float3" -1.3247337e-08 4.8572257e-17 0.1111272 ;
-	setAttr ".tk[47]" -type "float3" 0.034340274 4.8572257e-17 0.10568887 ;
-	setAttr ".tk[48]" -type "float3" 0.065320343 4.8572257e-17 0.089905262 ;
-	setAttr ".tk[49]" -type "float3" 0.089905292 4.8572257e-17 0.065320224 ;
-	setAttr ".tk[50]" -type "float3" 0.10568857 4.8572257e-17 0.034340356 ;
-	setAttr ".tk[51]" -type "float3" 0.11112684 4.8572257e-17 -5.298935e-08 ;
-	setAttr ".tk[52]" -type "float3" 0.10568857 4.8572257e-17 -0.034340356 ;
-	setAttr ".tk[53]" -type "float3" 0.089905277 4.8572257e-17 -0.065320224 ;
-	setAttr ".tk[54]" -type "float3" 0.065320224 4.8572257e-17 -0.089905262 ;
-	setAttr ".tk[55]" -type "float3" 0.034340244 4.8572257e-17 -0.10568792 ;
-	setAttr ".tk[56]" -type "float3" -9.9353628e-09 4.8572257e-17 -0.1111272 ;
-	setAttr ".tk[57]" -type "float3" -0.034340333 4.8572257e-17 -0.10568792 ;
-	setAttr ".tk[58]" -type "float3" -0.065320343 4.8572257e-17 -0.089905262 ;
-	setAttr ".tk[59]" -type "float3" -0.089905322 4.8572257e-17 -0.065320224 ;
-	setAttr ".tk[60]" -type "float3" -0.10568863 4.8572257e-17 -0.034340356 ;
-	setAttr ".tk[61]" -type "float3" -0.11112684 4.8572257e-17 -5.298935e-08 ;
+	setAttr -s 21 ".tk[41:61]" -type "float3"  -0.10568917 4.8572257e-17
+		 0.034340356 -0.089905322 4.8572257e-17 0.065320224 -1.3247337e-08 4.8572257e-17 -5.298935e-08
+		 -0.065320611 4.8572257e-17 0.089905262 -0.034340244 4.8572257e-17 0.10568887 -1.3247337e-08
+		 4.8572257e-17 0.1111272 0.034340274 4.8572257e-17 0.10568887 0.065320343 4.8572257e-17
+		 0.089905262 0.089905292 4.8572257e-17 0.065320224 0.10568857 4.8572257e-17 0.034340356
+		 0.11112684 4.8572257e-17 -5.298935e-08 0.10568857 4.8572257e-17 -0.034340356 0.089905277
+		 4.8572257e-17 -0.065320224 0.065320224 4.8572257e-17 -0.089905262 0.034340244 4.8572257e-17
+		 -0.10568792 -9.9353628e-09 4.8572257e-17 -0.1111272 -0.034340333 4.8572257e-17 -0.10568792
+		 -0.065320343 4.8572257e-17 -0.089905262 -0.089905322 4.8572257e-17 -0.065320224 -0.10568863
+		 4.8572257e-17 -0.034340356 -0.11112684 4.8572257e-17 -5.298935e-08;
 createNode polyExtrudeFace -n "polyExtrudeFace5";
 	rename -uid "999B0835-4939-16D3-4E9B-26B59E6BD6A2";
 	setAttr ".ics" -type "componentList" 1 "f[60:79]";
@@ -37430,28 +37418,16 @@ createNode polyExtrudeFace -n "polyExtrudeFace5";
 createNode polyTweak -n "polyTweak4";
 	rename -uid "127A9C98-4085-F37E-A64A-6D91855F44E3";
 	setAttr ".uopa" yes;
-	setAttr -s 23 ".tk";
-	setAttr ".tk[61]" -type "float3" -0.19954123 -2.0816682e-17 0.064834878 ;
-	setAttr ".tk[62]" -type "float3" -0.16973968 -2.0816682e-17 0.12332297 ;
-	setAttr ".tk[63]" -type "float3" -1.7976761e-08 -2.0816682e-17 -1.1255295e-07 ;
-	setAttr ".tk[64]" -type "float3" -0.12332296 -2.0816682e-17 0.16973974 ;
-	setAttr ".tk[65]" -type "float3" -0.0648349 -2.0816682e-17 0.19954115 ;
-	setAttr ".tk[66]" -type "float3" -1.7976761e-08 -2.0816682e-17 0.20981024 ;
-	setAttr ".tk[67]" -type "float3" 0.064834885 -2.0816682e-17 0.19954115 ;
-	setAttr ".tk[68]" -type "float3" 0.12332296 -2.0816682e-17 0.16973974 ;
-	setAttr ".tk[69]" -type "float3" 0.1697395 -2.0816682e-17 0.12332297 ;
-	setAttr ".tk[70]" -type "float3" 0.19954127 -2.0816682e-17 0.064834878 ;
-	setAttr ".tk[71]" -type "float3" 0.20981023 -2.0816682e-17 -1.1255295e-07 ;
-	setAttr ".tk[72]" -type "float3" 0.19954127 -2.0816682e-17 -0.064835079 ;
-	setAttr ".tk[73]" -type "float3" 0.1697395 -2.0816682e-17 -0.12332297 ;
-	setAttr ".tk[74]" -type "float3" 0.12332296 -2.0816682e-17 -0.16973943 ;
-	setAttr ".tk[75]" -type "float3" 0.064834878 -2.0816682e-17 -0.19954115 ;
-	setAttr ".tk[76]" -type "float3" -1.1723959e-08 -2.0816682e-17 -0.20981024 ;
-	setAttr ".tk[77]" -type "float3" -0.064834878 -2.0816682e-17 -0.19954115 ;
-	setAttr ".tk[78]" -type "float3" -0.12332296 -2.0816682e-17 -0.16973943 ;
-	setAttr ".tk[79]" -type "float3" -0.1697395 -2.0816682e-17 -0.12332297 ;
-	setAttr ".tk[80]" -type "float3" -0.19954123 -2.0816682e-17 -0.064835079 ;
-	setAttr ".tk[81]" -type "float3" -0.20981021 -2.0816682e-17 -1.1255295e-07 ;
+	setAttr -s 21 ".tk[61:81]" -type "float3"  -0.19954123 -2.0816682e-17
+		 0.064834878 -0.16973968 -2.0816682e-17 0.12332297 -1.7976761e-08 -2.0816682e-17 -1.1255295e-07
+		 -0.12332296 -2.0816682e-17 0.16973974 -0.0648349 -2.0816682e-17 0.19954115 -1.7976761e-08
+		 -2.0816682e-17 0.20981024 0.064834885 -2.0816682e-17 0.19954115 0.12332296 -2.0816682e-17
+		 0.16973974 0.1697395 -2.0816682e-17 0.12332297 0.19954127 -2.0816682e-17 0.064834878
+		 0.20981023 -2.0816682e-17 -1.1255295e-07 0.19954127 -2.0816682e-17 -0.064835079 0.1697395
+		 -2.0816682e-17 -0.12332297 0.12332296 -2.0816682e-17 -0.16973943 0.064834878 -2.0816682e-17
+		 -0.19954115 -1.1723959e-08 -2.0816682e-17 -0.20981024 -0.064834878 -2.0816682e-17
+		 -0.19954115 -0.12332296 -2.0816682e-17 -0.16973943 -0.1697395 -2.0816682e-17 -0.12332297
+		 -0.19954123 -2.0816682e-17 -0.064835079 -0.20981021 -2.0816682e-17 -1.1255295e-07;
 createNode polyExtrudeFace -n "polyExtrudeFace6";
 	rename -uid "99FAD9F8-41BF-A956-3B93-86BB93675ED3";
 	setAttr ".ics" -type "componentList" 1 "f[80:99]";
@@ -37737,6 +37713,83 @@ createNode polySplit -n "polySplit18";
 	setAttr -s 2 ".d[0:1]"  -2147483605 -2147483645;
 	setAttr ".sma" 180;
 	setAttr ".m2015" yes;
+createNode reference -n "PlantRN";
+	rename -uid "A1A27FBA-4C53-2097-DDBA-B8914231F87D";
+	setAttr ".ed" -type "dataReferenceEdits" 
+		"PlantRN"
+		"PlantRN" 0
+		"PlantRN" 35
+		2 "|Plant:Vase_Plant|Plant:Vase" "translate" " -type \"double3\" 9.0453306012464747 3.98001241683959961 -11.27363063970795842"
+		
+		2 "|Plant:Vase_Plant|Plant:Vase" "rotate" " -type \"double3\" 0 -95.87478176593717194 0"
+		
+		2 "|Plant:Vase_Plant|Plant:Vase" "rotatePivot" " -type \"double3\" 0.65164464712142944 0.70575189590454102 0.46572184562683105"
+		
+		2 "|Plant:Vase_Plant|Plant:Vase" "rotatePivotTranslate" " -type \"double3\" 0 0 0"
+		
+		2 "|Plant:Vase_Plant|Plant:Vase" "scalePivot" " -type \"double3\" 0.65164464712142944 0.70575189590454102 0.46572184562683105"
+		
+		2 "|Plant:Vase_Plant|Plant:Dirt" "translate" " -type \"double3\" 9.0453306012464747 3.98001241683959961 -11.27363063970795842"
+		
+		2 "|Plant:Vase_Plant|Plant:Dirt" "rotate" " -type \"double3\" 0 -95.87478176593717194 0"
+		
+		2 "|Plant:Vase_Plant|Plant:Dirt" "rotatePivot" " -type \"double3\" 0.65164464712142944 0.70575189590454102 0.46572184562683105"
+		
+		2 "|Plant:Vase_Plant|Plant:Dirt" "rotatePivotTranslate" " -type \"double3\" 0 0 0"
+		
+		2 "|Plant:Vase_Plant|Plant:Dirt" "scalePivot" " -type \"double3\" 0.65164464712142944 0.70575189590454102 0.46572184562683105"
+		
+		2 "|Plant:Vase_Plant|Plant:Stem" "translate" " -type \"double3\" 9.0453306012464747 3.98001241683959961 -11.27363063970795842"
+		
+		2 "|Plant:Vase_Plant|Plant:Stem" "rotate" " -type \"double3\" 0 -95.87478176593717194 0"
+		
+		2 "|Plant:Vase_Plant|Plant:Stem" "rotatePivot" " -type \"double3\" 0.65164464712142944 0.70575189590454102 0.46572184562683105"
+		
+		2 "|Plant:Vase_Plant|Plant:Stem" "rotatePivotTranslate" " -type \"double3\" 0 0 0"
+		
+		2 "|Plant:Vase_Plant|Plant:Stem" "scalePivot" " -type \"double3\" 0.65164464712142944 0.70575189590454102 0.46572184562683105"
+		
+		2 "|Plant:Vase_Plant|Plant:Leaf" "translate" " -type \"double3\" 9.0453306012464747 3.98001241683959961 -11.27363063970795842"
+		
+		2 "|Plant:Vase_Plant|Plant:Leaf" "rotate" " -type \"double3\" 0 -95.87478176593717194 0"
+		
+		2 "|Plant:Vase_Plant|Plant:Leaf" "rotatePivot" " -type \"double3\" 0.65164464712142944 0.70575189590454102 0.46572184562683105"
+		
+		2 "|Plant:Vase_Plant|Plant:Leaf" "rotatePivotTranslate" " -type \"double3\" 0 0 0"
+		
+		2 "|Plant:Vase_Plant|Plant:Leaf" "scalePivot" " -type \"double3\" 0.65164464712142944 0.70575189590454102 0.46572184562683105"
+		
+		2 "|Plant:Vase_Plant|Plant:Leaf1" "translate" " -type \"double3\" 9.0453306012464747 3.98001241683959961 -11.27363063970795842"
+		
+		2 "|Plant:Vase_Plant|Plant:Leaf1" "rotate" " -type \"double3\" 0 -95.87478176593717194 0"
+		
+		2 "|Plant:Vase_Plant|Plant:Leaf1" "rotatePivot" " -type \"double3\" 0.65164464712142944 0.70575189590454102 0.46572184562683105"
+		
+		2 "|Plant:Vase_Plant|Plant:Leaf1" "rotatePivotTranslate" " -type \"double3\" 0 0 0"
+		
+		2 "|Plant:Vase_Plant|Plant:Leaf1" "scalePivot" " -type \"double3\" 0.65164464712142944 0.70575189590454102 0.46572184562683105"
+		
+		2 "|Plant:Vase_Plant|Plant:Leaf2" "translate" " -type \"double3\" 9.0453306012464747 3.98001241683959961 -11.27363063970795842"
+		
+		2 "|Plant:Vase_Plant|Plant:Leaf2" "rotate" " -type \"double3\" 0 -95.87478176593717194 0"
+		
+		2 "|Plant:Vase_Plant|Plant:Leaf2" "rotatePivot" " -type \"double3\" 0.65164464712142944 0.70575189590454102 0.46572184562683105"
+		
+		2 "|Plant:Vase_Plant|Plant:Leaf2" "rotatePivotTranslate" " -type \"double3\" 0 0 0"
+		
+		2 "|Plant:Vase_Plant|Plant:Leaf2" "scalePivot" " -type \"double3\" 0.65164464712142944 0.70575189590454102 0.46572184562683105"
+		
+		2 "|Plant:Vase_Plant|Plant:Leaf3" "translate" " -type \"double3\" 9.0453306012464747 3.98001241683959961 -11.27363063970795842"
+		
+		2 "|Plant:Vase_Plant|Plant:Leaf3" "rotate" " -type \"double3\" 0 -95.87478176593717194 0"
+		
+		2 "|Plant:Vase_Plant|Plant:Leaf3" "rotatePivot" " -type \"double3\" 0.65164464712142944 0.70575189590454102 0.46572184562683105"
+		
+		2 "|Plant:Vase_Plant|Plant:Leaf3" "rotatePivotTranslate" " -type \"double3\" 0 0 0"
+		
+		2 "|Plant:Vase_Plant|Plant:Leaf3" "scalePivot" " -type \"double3\" 0.65164464712142944 0.70575189590454102 0.46572184562683105";
+	setAttr ".ptag" -type "string" "";
+lockNode -l 1 ;
 select -ne :time1;
 	setAttr ".o" 1;
 	setAttr ".unw" 1;
@@ -37756,7 +37809,7 @@ select -ne :postProcessList1;
 	setAttr -s 2 ".p";
 select -ne :defaultRenderUtilityList1;
 select -ne :defaultRenderingList1;
-	setAttr -s 2 ".r";
+	setAttr -s 3 ".r";
 select -ne :defaultTextureList1;
 select -ne :standardSurface1;
 	setAttr ".bc" -type "float3" 0.40000001 0.40000001 0.40000001 ;
@@ -37765,7 +37818,7 @@ select -ne :openPBR_shader1;
 	setAttr ".bc" -type "float3" 0.40000001 0.40000001 0.40000001 ;
 	setAttr ".sr" 0.5;
 select -ne :initialShadingGroup;
-	setAttr -s 41 ".dsm";
+	setAttr -s 48 ".dsm";
 	setAttr ".ro" yes;
 	setAttr -s 14 ".gn";
 select -ne :initialParticleSE;
@@ -37788,8 +37841,6 @@ select -ne :defaultColorMgtGlobals;
 select -ne :hardwareRenderGlobals;
 	setAttr ".ctrs" 256;
 	setAttr ".btrs" 512;
-select -ne :ikSystem;
-	setAttr -s 4 ".sol";
 connectAttr "Floor_Lyr.di" "Floor_Base.do";
 connectAttr "Wall_Lyr.di" "Wall.do";
 connectAttr "deleteComponent4.og" "WallShape.i";
