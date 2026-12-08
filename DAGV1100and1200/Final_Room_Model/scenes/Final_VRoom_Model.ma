@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: Final_VRoom_Model.ma
-//Last modified: Tue, Dec 08, 2026 03:44:15 AM
+//Last modified: Tue, Dec 08, 2026 04:15:37 AM
 //Codeset: 1252
 file -rdi 1 -ns "Gem" -rfn "GemRN" -op "v=0;" -typ "mayaAscii" "C:/GitHub/Essentials/DAGV1100and1200/Final_Room_Model/scenes/Gem.ma";
 file -rdi 1 -ns "Plant" -rfn "PlantRN" -op "v=0;" -typ "mayaAscii" "C:/GitHub/Essentials/DAGV1100and1200/Final_Room_Model/scenes/Plant.ma";
@@ -19,18 +19,18 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "7E4D5D53-4FE1-5701-1460-61B1AF04548E";
+fileInfo "UUID" "19F2472F-4140-BBF4-7F84-24BD00182315";
 createNode transform -s -n "persp";
 	rename -uid "F70C4F91-44DE-53B5-DC8D-F1BCBA5721FA";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 11.407174697329136 26.693034584697742 56.776567131588443 ;
-	setAttr ".r" -type "double3" 337.19999999120807 2882.3999999999769 -6.9635716011142705e-16 ;
+	setAttr ".t" -type "double3" 27.75987827102422 28.608778534351732 63.012112939345215 ;
+	setAttr ".r" -type "double3" 341.39999999112513 2907.9999999992006 -9.0055024419441856e-16 ;
 	setAttr ".rpt" -type "double3" -4.9556487937037636e-18 -1.3795998663657173e-16 -4.8244551332672564e-17 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "F90F3AD6-4BB9-AE45-64D2-F8B145828999";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 73.786379722091155;
+	setAttr ".coi" 85.359265310549375;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -24260,6 +24260,7 @@ createNode mesh -n "BookShape" -p "Book";
 		77 0 
 		85 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+	setAttr ".bw" 3;
 	setAttr ".dr" 1;
 createNode transform -n "Book1" -p "Books";
 	rename -uid "7ECD36C3-455B-8562-6751-67948C5B6053";
@@ -26741,11 +26742,10 @@ createNode aiAreaLight -n "aiAreaLightShape1" -p "aiAreaLight1";
 	setAttr -k off ".v";
 	setAttr ".csh" no;
 	setAttr ".rcsh" no;
-	setAttr ".intensity" 0.89743590354919434;
+	setAttr ".intensity" 0.06410256028175354;
 	setAttr ".shc" -type "float3" 0.19117647 0.19117647 0.19117647 ;
 	setAttr ".ai_exposure" 2.9220778942108154;
 	setAttr ".ai_normalize" no;
-	setAttr ".ai_use_color_temperature" yes;
 	setAttr ".ai_color_temperature" 5466.2578125;
 	setAttr ".ai_shadow_color" -type "float3" 0.19117647 0.19117647 0.19117647 ;
 	setAttr ".ai_spread" 0.84558820724487305;
@@ -26764,7 +26764,7 @@ createNode aiAreaLight -n "aiAreaLightShape2" -p "aiAreaLight2";
 	setAttr -k off ".v";
 	setAttr ".csh" no;
 	setAttr ".rcsh" no;
-	setAttr ".intensity" 0;
+	setAttr ".intensity" 2.307692289352417;
 	setAttr ".shc" -type "float3" 0.19117647 0.19117647 0.19117647 ;
 	setAttr ".ai_exposure" 2.9220778942108154;
 	setAttr ".ai_normalize" no;
@@ -26773,8 +26773,8 @@ createNode aiAreaLight -n "aiAreaLightShape2" -p "aiAreaLight2";
 	setAttr ".aal" -type "attributeAlias" 4 "exposure" "aiExposure" "normalize" "aiNormalize" ;
 createNode transform -n "aiAreaLight3";
 	rename -uid "DFA961B4-4E09-148D-BC3D-7A9C55BFB80B";
-	setAttr ".t" -type "double3" 15.068924395065945 7.7349905112023194 -5.8929109731783988 ;
-	setAttr ".r" -type "double3" -78.19201602260955 0 -87.508990970187384 ;
+	setAttr ".t" -type "double3" 15.068924395065945 5.3254972027858827 4.869186431836809 ;
+	setAttr ".r" -type "double3" -92.236611277700462 0 -87.508990970187426 ;
 	setAttr ".s" -type "double3" 7.332212651796751 7.332212651796751 7.332212651796751 ;
 createNode aiAreaLight -n "aiAreaLightShape3" -p "aiAreaLight3";
 	rename -uid "631BC027-41A2-324F-05F8-D382239D83BB";
@@ -26782,19 +26782,18 @@ createNode aiAreaLight -n "aiAreaLightShape3" -p "aiAreaLight3";
 	setAttr -k off ".v";
 	setAttr ".csh" no;
 	setAttr ".rcsh" no;
-	setAttr ".intensity" 0.32051283121109009;
+	setAttr ".intensity" 0.06410256028175354;
 	setAttr ".shc" -type "float3" 0.19117647 0.19117647 0.19117647 ;
 	setAttr ".ai_exposure" 2.9220778942108154;
 	setAttr ".ai_normalize" no;
-	setAttr ".ai_use_color_temperature" yes;
 	setAttr ".ai_color_temperature" 6840.49072265625;
 	setAttr ".ai_shadow_color" -type "float3" 0.19117647 0.19117647 0.19117647 ;
 	setAttr ".ai_translator" -type "string" "quad";
 	setAttr ".aal" -type "attributeAlias" 4 "exposure" "aiExposure" "normalize" "aiNormalize" ;
 createNode transform -n "Angle1";
 	rename -uid "E38903CC-4E6D-B0D5-7274-6995178C41C4";
-	setAttr ".t" -type "double3" 16.182307277691567 11.514774958628406 39.093133244082409 ;
-	setAttr ".r" -type "double3" -8.9937162793100018 25.565073928224898 0 ;
+	setAttr ".t" -type "double3" 14.958577423800172 16.475123678041577 40.563341997658085 ;
+	setAttr ".r" -type "double3" -13.568436744680479 22.491948103562795 0.71978138430049854 ;
 	setAttr ".s" -type "double3" 0.78675488886504252 0.78675488886504252 0.78675488886504252 ;
 createNode camera -n "AngleShape1" -p "Angle1";
 	rename -uid "D26E918E-4C1D-1CAE-CE48-1A838E41B585";
@@ -34399,27 +34398,27 @@ createNode groupId -n "groupId136";
 	rename -uid "06D4965C-40A1-A9AD-CE13-D4AF71887536";
 	setAttr ".ihi" 0;
 createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
-	rename -uid "AE340091-41DF-2EC3-12D5-F0A1E54FB532";
+	rename -uid "F365AAFF-490C-6DD5-8FEA-00B705D2F9D6";
 	setAttr -s 18 ".tgi";
 	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
-	setAttr ".tgi[0].vl" -type "double2" 3422.6646991603593 -148.80951789636487 ;
-	setAttr ".tgi[0].vh" -type "double2" 9009.4776639735446 1364.2856600738726 ;
+	setAttr ".tgi[0].vl" -type "double2" 3421.0621351214231 -149.99999403953586 ;
+	setAttr ".tgi[0].vh" -type "double2" 9012.2707041555477 1364.285660073873 ;
 	setAttr -s 4 ".tgi[0].ni";
-	setAttr ".tgi[0].ni[0].x" 995.53607177734375;
-	setAttr ".tgi[0].ni[0].y" -24.87901496887207;
+	setAttr ".tgi[0].ni[0].x" 1825.4354248046875;
+	setAttr ".tgi[0].ni[0].y" 29.795778274536133;
 	setAttr ".tgi[0].ni[0].nvs" 1923;
-	setAttr ".tgi[0].ni[1].x" 1825.4354248046875;
-	setAttr ".tgi[0].ni[1].y" 29.795778274536133;
+	setAttr ".tgi[0].ni[1].x" 995.53607177734375;
+	setAttr ".tgi[0].ni[1].y" -24.87901496887207;
 	setAttr ".tgi[0].ni[1].nvs" 1923;
-	setAttr ".tgi[0].ni[2].x" 1599.72119140625;
-	setAttr ".tgi[0].ni[2].y" 29.795778274536133;
-	setAttr ".tgi[0].ni[2].nvs" 1971;
-	setAttr ".tgi[0].ni[3].x" 1297.675048828125;
-	setAttr ".tgi[0].ni[3].y" 20.683313369750977;
-	setAttr ".tgi[0].ni[3].nvs" 1923;
+	setAttr ".tgi[0].ni[2].x" 1297.675048828125;
+	setAttr ".tgi[0].ni[2].y" 20.683313369750977;
+	setAttr ".tgi[0].ni[2].nvs" 1923;
+	setAttr ".tgi[0].ni[3].x" 1599.72119140625;
+	setAttr ".tgi[0].ni[3].y" 29.795778274536133;
+	setAttr ".tgi[0].ni[3].nvs" 1971;
 	setAttr ".tgi[1].tn" -type "string" "Untitled_2";
-	setAttr ".tgi[1].vl" -type "double2" -1245.4211959326535 -330.95236780151544 ;
-	setAttr ".tgi[1].vh" -type "double2" 750.18312037355133 209.52380119808169 ;
+	setAttr ".tgi[1].vl" -type "double2" -1247.0237599715374 -332.14284394468621 ;
+	setAttr ".tgi[1].vh" -type "double2" 752.97616055560616 209.52380119808186 ;
 	setAttr -s 6 ".tgi[1].ni";
 	setAttr ".tgi[1].ni[0].x" -272.85714721679688;
 	setAttr ".tgi[1].ni[0].y" 170;
@@ -34427,28 +34426,28 @@ createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
 	setAttr ".tgi[1].ni[1].x" -580;
 	setAttr ".tgi[1].ni[1].y" 147.14285278320312;
 	setAttr ".tgi[1].ni[1].nvs" 1923;
-	setAttr ".tgi[1].ni[2].x" 260.169189453125;
+	setAttr ".tgi[1].ni[2].x" 485.88348388671875;
 	setAttr ".tgi[1].ni[2].y" -125.86656951904297;
-	setAttr ".tgi[1].ni[2].nvs" 1971;
-	setAttr ".tgi[1].ni[3].x" 485.88348388671875;
-	setAttr ".tgi[1].ni[3].y" -125.86656951904297;
+	setAttr ".tgi[1].ni[2].nvs" 1923;
+	setAttr ".tgi[1].ni[3].x" -272.85714721679688;
+	setAttr ".tgi[1].ni[3].y" 170;
 	setAttr ".tgi[1].ni[3].nvs" 1923;
-	setAttr ".tgi[1].ni[4].x" -272.85714721679688;
-	setAttr ".tgi[1].ni[4].y" 170;
-	setAttr ".tgi[1].ni[4].nvs" 1923;
+	setAttr ".tgi[1].ni[4].x" 260.169189453125;
+	setAttr ".tgi[1].ni[4].y" -125.86656951904297;
+	setAttr ".tgi[1].ni[4].nvs" 1971;
 	setAttr ".tgi[1].ni[5].x" -580;
 	setAttr ".tgi[1].ni[5].y" 147.14285278320312;
 	setAttr ".tgi[1].ni[5].nvs" 1923;
 	setAttr ".tgi[2].tn" -type "string" "Untitled_3";
-	setAttr ".tgi[2].vl" -type "double2" -896.9321987913512 -185.71427833466333 ;
-	setAttr ".tgi[2].vh" -type "double2" 790.97982204913933 271.4285606429695 ;
+	setAttr ".tgi[2].vl" -type "double2" -898.53476283023485 -186.90475447783427 ;
+	setAttr ".tgi[2].vh" -type "double2" 793.77286223119461 271.42856064296956 ;
 	setAttr -s 4 ".tgi[2].ni";
-	setAttr ".tgi[2].ni[0].x" -237.05239868164062;
-	setAttr ".tgi[2].ni[0].y" 204.89004516601562;
-	setAttr ".tgi[2].ni[0].nvs" 1923;
-	setAttr ".tgi[2].ni[1].x" 48.571430206298828;
-	setAttr ".tgi[2].ni[1].y" 215.71427917480469;
-	setAttr ".tgi[2].ni[1].nvs" 1971;
+	setAttr ".tgi[2].ni[0].x" 48.571430206298828;
+	setAttr ".tgi[2].ni[0].y" 215.71427917480469;
+	setAttr ".tgi[2].ni[0].nvs" 1971;
+	setAttr ".tgi[2].ni[1].x" -237.05239868164062;
+	setAttr ".tgi[2].ni[1].y" 204.89004516601562;
+	setAttr ".tgi[2].ni[1].nvs" 1923;
 	setAttr ".tgi[2].ni[2].x" 360;
 	setAttr ".tgi[2].ni[2].y" 192.85714721679688;
 	setAttr ".tgi[2].ni[2].nvs" 1923;
@@ -34456,24 +34455,24 @@ createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
 	setAttr ".tgi[2].ni[3].y" 194.78852844238281;
 	setAttr ".tgi[2].ni[3].nvs" 1923;
 	setAttr ".tgi[3].tn" -type "string" "Untitled_4";
-	setAttr ".tgi[3].vl" -type "double2" -1401.6025084078844 -373.80950895566832 ;
-	setAttr ".tgi[3].vh" -type "double2" 888.50729070121838 246.42856163638038 ;
+	setAttr ".tgi[3].vl" -type "double2" -1403.2050724467683 -374.99998509883949 ;
+	setAttr ".tgi[3].vh" -type "double2" 891.30033088327332 246.42856163638021 ;
 	setAttr -s 4 ".tgi[3].ni";
-	setAttr ".tgi[3].ni[0].x" 128.57142639160156;
+	setAttr ".tgi[3].ni[0].x" -97.142852783203125;
 	setAttr ".tgi[3].ni[0].y" 89.285713195800781;
-	setAttr ".tgi[3].ni[0].nvs" 1923;
+	setAttr ".tgi[3].ni[0].nvs" 1971;
 	setAttr ".tgi[3].ni[1].x" -418.3502197265625;
 	setAttr ".tgi[3].ni[1].y" 159.03068542480469;
 	setAttr ".tgi[3].ni[1].nvs" 1923;
-	setAttr ".tgi[3].ni[2].x" -727.8740234375;
-	setAttr ".tgi[3].ni[2].y" 139.98307800292969;
+	setAttr ".tgi[3].ni[2].x" 128.57142639160156;
+	setAttr ".tgi[3].ni[2].y" 89.285713195800781;
 	setAttr ".tgi[3].ni[2].nvs" 1923;
-	setAttr ".tgi[3].ni[3].x" -97.142852783203125;
-	setAttr ".tgi[3].ni[3].y" 89.285713195800781;
-	setAttr ".tgi[3].ni[3].nvs" 1971;
+	setAttr ".tgi[3].ni[3].x" -727.8740234375;
+	setAttr ".tgi[3].ni[3].y" 139.98307800292969;
+	setAttr ".tgi[3].ni[3].nvs" 1923;
 	setAttr ".tgi[4].tn" -type "string" "Untitled_5";
-	setAttr ".tgi[4].vl" -type "double2" -831.68494863679098 -308.33332108126797 ;
-	setAttr ".tgi[4].vh" -type "double2" 1150.7325550065973 228.57141948881639 ;
+	setAttr ".tgi[4].vl" -type "double2" -833.28751267567532 -309.52379722443885 ;
+	setAttr ".tgi[4].vh" -type "double2" 1153.5255951886518 228.57141948881639 ;
 	setAttr -s 2 ".tgi[4].ni";
 	setAttr ".tgi[4].ni[0].x" 128.57142639160156;
 	setAttr ".tgi[4].ni[0].y" 75;
@@ -34482,23 +34481,23 @@ createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
 	setAttr ".tgi[4].ni[1].y" 75;
 	setAttr ".tgi[4].ni[1].nvs" 1971;
 	setAttr ".tgi[5].tn" -type "string" "Untitled_6";
-	setAttr ".tgi[5].vl" -type "double2" -1014.6519743333677 -427.38093539835927 ;
-	setAttr ".tgi[5].vh" -type "double2" 747.98531826308169 49.999998013179066 ;
+	setAttr ".tgi[5].vl" -type "double2" -1016.2545383722517 -428.57141154153072 ;
+	setAttr ".tgi[5].vh" -type "double2" 750.77835844513663 49.999998013178576 ;
 	setAttr -s 4 ".tgi[5].ni";
-	setAttr ".tgi[5].ni[0].x" -331.35733032226562;
-	setAttr ".tgi[5].ni[0].y" 12.152562141418457;
-	setAttr ".tgi[5].ni[0].nvs" 1923;
-	setAttr ".tgi[5].ni[1].x" -95.459266662597656;
-	setAttr ".tgi[5].ni[1].y" 25.253812789916992;
-	setAttr ".tgi[5].ni[1].nvs" 1971;
-	setAttr ".tgi[5].ni[2].x" -554.469482421875;
-	setAttr ".tgi[5].ni[2].y" 12.152562141418457;
+	setAttr ".tgi[5].ni[0].x" -95.459266662597656;
+	setAttr ".tgi[5].ni[0].y" 25.253812789916992;
+	setAttr ".tgi[5].ni[0].nvs" 1971;
+	setAttr ".tgi[5].ni[1].x" -331.35733032226562;
+	setAttr ".tgi[5].ni[1].y" 12.152562141418457;
+	setAttr ".tgi[5].ni[1].nvs" 1923;
+	setAttr ".tgi[5].ni[2].x" 128.57142639160156;
 	setAttr ".tgi[5].ni[2].nvs" 1923;
-	setAttr ".tgi[5].ni[3].x" 128.57142639160156;
+	setAttr ".tgi[5].ni[3].x" -554.469482421875;
+	setAttr ".tgi[5].ni[3].y" 12.152562141418457;
 	setAttr ".tgi[5].ni[3].nvs" 1923;
 	setAttr ".tgi[6].tn" -type "string" "Untitled_7";
-	setAttr ".tgi[6].vl" -type "double2" -857.23439817099757 -253.57141849540571 ;
-	setAttr ".tgi[6].vh" -type "double2" 826.2820184485538 202.38094433905616 ;
+	setAttr ".tgi[6].vl" -type "double2" -858.83696220988168 -254.76189463857668 ;
+	setAttr ".tgi[6].vh" -type "double2" 829.07505863060896 202.38094433905616 ;
 	setAttr -s 2 ".tgi[6].ni";
 	setAttr ".tgi[6].ni[0].x" 128.57142639160156;
 	setAttr ".tgi[6].ni[0].y" 32.142856597900391;
@@ -34507,8 +34506,8 @@ createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
 	setAttr ".tgi[6].ni[1].y" 32.142856597900391;
 	setAttr ".tgi[6].ni[1].nvs" 1971;
 	setAttr ".tgi[7].tn" -type "string" "Untitled_8";
-	setAttr ".tgi[7].vl" -type "double2" -1635.4394954530394 -583.33331015375018 ;
-	setAttr ".tgi[7].vh" -type "double2" 3485.4394219406358 803.57139664037027 ;
+	setAttr ".tgi[7].vl" -type "double2" -1637.0420594919237 -584.52378629692191 ;
+	setAttr ".tgi[7].vh" -type "double2" 3488.2324621226912 803.57139664036958 ;
 	setAttr -s 2 ".tgi[7].ni";
 	setAttr ".tgi[7].ni[0].x" -97.142852783203125;
 	setAttr ".tgi[7].ni[0].y" 44.047618865966797;
@@ -34517,8 +34516,8 @@ createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
 	setAttr ".tgi[7].ni[1].y" 44.047618865966797;
 	setAttr ".tgi[7].ni[1].nvs" 1923;
 	setAttr ".tgi[8].tn" -type "string" "Untitled_9";
-	setAttr ".tgi[8].vl" -type "double2" -826.32780599252203 -229.76189563198733 ;
-	setAttr ".tgi[8].vh" -type "double2" 1098.9468427786624 291.66665507687509 ;
+	setAttr ".tgi[8].vl" -type "double2" -827.93037003140603 -230.95237177515835 ;
+	setAttr ".tgi[8].vh" -type "double2" 1101.7398829607173 291.66665507687497 ;
 	setAttr -s 2 ".tgi[8].ni";
 	setAttr ".tgi[8].ni[0].x" -97.142852783203125;
 	setAttr ".tgi[8].ni[0].y" 47.619045257568359;
@@ -34527,8 +34526,8 @@ createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
 	setAttr ".tgi[8].ni[1].y" 47.619045257568359;
 	setAttr ".tgi[8].ni[1].nvs" 1923;
 	setAttr ".tgi[9].tn" -type "string" "Untitled_10";
-	setAttr ".tgi[9].vl" -type "double2" -1929.8076156240274 -821.42853878793323 ;
-	setAttr ".tgi[9].vh" -type "double2" 3111.9504257927501 544.04759742911062 ;
+	setAttr ".tgi[9].vl" -type "double2" -1931.4101796629141 -822.61901493110486 ;
+	setAttr ".tgi[9].vh" -type "double2" 3114.7434659748019 544.04759742910983 ;
 	setAttr -s 2 ".tgi[9].ni";
 	setAttr ".tgi[9].ni[0].x" -97.142852783203125;
 	setAttr ".tgi[9].ni[0].y" 16.666666030883789;
@@ -34537,8 +34536,8 @@ createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
 	setAttr ".tgi[9].ni[1].y" 16.666666030883789;
 	setAttr ".tgi[9].ni[1].nvs" 1923;
 	setAttr ".tgi[10].tn" -type "string" "Untitled_11";
-	setAttr ".tgi[10].vl" -type "double2" -921.01644691857825 -399.99998410542833 ;
-	setAttr ".tgi[10].vh" -type "double2" 674.58788528219804 32.142855865615246 ;
+	setAttr ".tgi[10].vl" -type "double2" -922.6190109574618 -401.19046024859972 ;
+	setAttr ".tgi[10].vh" -type "double2" 677.38092546425332 32.142855865614841 ;
 	setAttr -s 2 ".tgi[10].ni";
 	setAttr ".tgi[10].ni[0].x" -256.89505004882812;
 	setAttr ".tgi[10].ni[0].y" -71.673881530761719;
@@ -34547,8 +34546,8 @@ createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
 	setAttr ".tgi[10].ni[1].y" -71.673881530761719;
 	setAttr ".tgi[10].ni[1].nvs" 1923;
 	setAttr ".tgi[11].tn" -type "string" "Untitled_12";
-	setAttr ".tgi[11].vl" -type "double2" -1002.9761506214992 -273.80951292931138 ;
-	setAttr ".tgi[11].vh" -type "double2" 597.02378580021593 159.52380318490316 ;
+	setAttr ".tgi[11].vl" -type "double2" -1004.5787146603826 -274.99998907248226 ;
+	setAttr ".tgi[11].vh" -type "double2" 599.8168259822711 159.52380318490313 ;
 	setAttr -s 2 ".tgi[11].ni";
 	setAttr ".tgi[11].ni[0].x" -97.142852783203125;
 	setAttr ".tgi[11].ni[0].y" 45.238094329833984;
@@ -34557,8 +34556,8 @@ createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
 	setAttr ".tgi[11].ni[1].y" 45.238094329833984;
 	setAttr ".tgi[11].ni[1].nvs" 1923;
 	setAttr ".tgi[12].tn" -type "string" "Untitled_13";
-	setAttr ".tgi[12].vl" -type "double2" -472.39009111901424 -160.71427932807404 ;
-	setAttr ".tgi[12].vh" -type "double2" 661.67579788319028 146.42856561002304 ;
+	setAttr ".tgi[12].vl" -type "double2" -473.99265515789818 -161.90475547124498 ;
+	setAttr ".tgi[12].vh" -type "double2" 664.46883806524522 146.42856561002301 ;
 	setAttr -s 2 ".tgi[12].ni";
 	setAttr ".tgi[12].ni[0].x" 128.57142639160156;
 	setAttr ".tgi[12].ni[0].y" 79.76190185546875;
@@ -34567,8 +34566,8 @@ createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
 	setAttr ".tgi[12].ni[1].y" 79.76190185546875;
 	setAttr ".tgi[12].ni[1].nvs" 1971;
 	setAttr ".tgi[13].tn" -type "string" "Untitled_14";
-	setAttr ".tgi[13].vl" -type "double2" -1544.7343708522035 -520.23807456569159 ;
-	setAttr ".tgi[13].vh" -type "double2" 2138.7819662944921 477.38093341153854 ;
+	setAttr ".tgi[13].vl" -type "double2" -1546.3369348910874 -521.42855070886253 ;
+	setAttr ".tgi[13].vh" -type "double2" 2141.5750064765471 477.38093341153854 ;
 	setAttr -s 2 ".tgi[13].ni";
 	setAttr ".tgi[13].ni[0].x" -97.142852783203125;
 	setAttr ".tgi[13].ni[0].y" 83.333328247070312;
@@ -34577,8 +34576,8 @@ createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
 	setAttr ".tgi[13].ni[1].y" 83.333328247070312;
 	setAttr ".tgi[13].ni[1].nvs" 1923;
 	setAttr ".tgi[14].tn" -type "string" "Untitled_15";
-	setAttr ".tgi[14].vl" -type "double2" -1465.2014069795925 -341.66665309005367 ;
-	setAttr ".tgi[14].vh" -type "double2" 855.6776216760818 286.9047505041915 ;
+	setAttr ".tgi[14].vl" -type "double2" -1466.8039710184764 -342.85712923322455 ;
+	setAttr ".tgi[14].vh" -type "double2" 858.47066185813674 286.9047505041915 ;
 	setAttr -s 4 ".tgi[14].ni";
 	setAttr ".tgi[14].ni[0].x" -379.37759399414062;
 	setAttr ".tgi[14].ni[0].y" 190.67442321777344;
@@ -34586,56 +34585,56 @@ createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
 	setAttr ".tgi[14].ni[1].x" -134.28570556640625;
 	setAttr ".tgi[14].ni[1].y" 49.999996185302734;
 	setAttr ".tgi[14].ni[1].nvs" 2387;
-	setAttr ".tgi[14].ni[2].x" 128.57142639160156;
-	setAttr ".tgi[14].ni[2].y" 49.999996185302734;
+	setAttr ".tgi[14].ni[2].x" 0.14619883894920349;
+	setAttr ".tgi[14].ni[2].y" 150.1982421875;
 	setAttr ".tgi[14].ni[2].nvs" 1923;
-	setAttr ".tgi[14].ni[3].x" 0.14619883894920349;
-	setAttr ".tgi[14].ni[3].y" 150.1982421875;
+	setAttr ".tgi[14].ni[3].x" 128.57142639160156;
+	setAttr ".tgi[14].ni[3].y" 49.999996185302734;
 	setAttr ".tgi[14].ni[3].nvs" 1923;
 	setAttr ".tgi[15].tn" -type "string" "Untitled_16";
-	setAttr ".tgi[15].vl" -type "double2" -2586.7215089345341 -1027.380911556503 ;
-	setAttr ".tgi[15].vh" -type "double2" 2046.245339934937 227.38094334564545 ;
+	setAttr ".tgi[15].vl" -type "double2" -2588.324072973418 -1028.5713876996738 ;
+	setAttr ".tgi[15].vh" -type "double2" 2049.0383801169914 227.38094334564553 ;
 	setAttr -s 4 ".tgi[15].ni";
-	setAttr ".tgi[15].ni[0].x" -820;
-	setAttr ".tgi[15].ni[0].y" 81.428573608398438;
+	setAttr ".tgi[15].ni[0].x" -512.85711669921875;
+	setAttr ".tgi[15].ni[0].y" 104.28571319580078;
 	setAttr ".tgi[15].ni[0].nvs" 1923;
-	setAttr ".tgi[15].ni[1].x" 105.71428680419922;
-	setAttr ".tgi[15].ni[1].y" 104.28571319580078;
+	setAttr ".tgi[15].ni[1].x" -820;
+	setAttr ".tgi[15].ni[1].y" 81.428573608398438;
 	setAttr ".tgi[15].ni[1].nvs" 1923;
 	setAttr ".tgi[15].ni[2].x" -205.71427917480469;
 	setAttr ".tgi[15].ni[2].y" 127.14286041259766;
 	setAttr ".tgi[15].ni[2].nvs" 1971;
-	setAttr ".tgi[15].ni[3].x" -512.85711669921875;
+	setAttr ".tgi[15].ni[3].x" 105.71428680419922;
 	setAttr ".tgi[15].ni[3].y" 104.28571319580078;
 	setAttr ".tgi[15].ni[3].nvs" 1923;
 	setAttr ".tgi[16].tn" -type "string" "Untitled_17";
-	setAttr ".tgi[16].vl" -type "double2" -2724.0841408388706 -126.19047117611737 ;
-	setAttr ".tgi[16].vh" -type "double2" 555.03660798145643 761.90473162938792 ;
+	setAttr ".tgi[16].vl" -type "double2" -2725.6867048777549 -127.38094731928837 ;
+	setAttr ".tgi[16].vh" -type "double2" 557.82964816351171 761.90473162938804 ;
 	setAttr -s 4 ".tgi[16].ni";
 	setAttr ".tgi[16].ni[0].x" -97.142852783203125;
 	setAttr ".tgi[16].ni[0].y" 41.666664123535156;
 	setAttr ".tgi[16].ni[0].nvs" 1971;
-	setAttr ".tgi[16].ni[1].x" -433.44091796875;
-	setAttr ".tgi[16].ni[1].y" 79.81146240234375;
+	setAttr ".tgi[16].ni[1].x" -662.0123291015625;
+	setAttr ".tgi[16].ni[1].y" 100.04955291748047;
 	setAttr ".tgi[16].ni[1].nvs" 1923;
-	setAttr ".tgi[16].ni[2].x" 128.57142639160156;
-	setAttr ".tgi[16].ni[2].y" 41.666664123535156;
+	setAttr ".tgi[16].ni[2].x" -433.44091796875;
+	setAttr ".tgi[16].ni[2].y" 79.81146240234375;
 	setAttr ".tgi[16].ni[2].nvs" 1923;
-	setAttr ".tgi[16].ni[3].x" -662.0123291015625;
-	setAttr ".tgi[16].ni[3].y" 100.04955291748047;
+	setAttr ".tgi[16].ni[3].x" 128.57142639160156;
+	setAttr ".tgi[16].ni[3].y" 41.666664123535156;
 	setAttr ".tgi[16].ni[3].nvs" 1923;
 	setAttr ".tgi[17].tn" -type "string" "Untitled_18";
-	setAttr ".tgi[17].vl" -type "double2" -1625.4524555996848 -1085.2408368541257 ;
-	setAttr ".tgi[17].vh" -type "double2" 1363.0186035940071 899.52655851946258 ;
+	setAttr ".tgi[17].vl" -type "double2" -3757.7066175994473 -2392.2304813824039 ;
+	setAttr ".tgi[17].vh" -type "double2" 3164.8494983003311 2205.3257269045694 ;
 	setAttr -s 4 ".tgi[17].ni";
 	setAttr ".tgi[17].ni[0].x" 142.85714721679688;
 	setAttr ".tgi[17].ni[0].y" 73.809524536132812;
 	setAttr ".tgi[17].ni[0].nvs" 1923;
-	setAttr ".tgi[17].ni[1].x" -337.09344482421875;
-	setAttr ".tgi[17].ni[1].y" 50.478591918945312;
+	setAttr ".tgi[17].ni[1].x" -550.10406494140625;
+	setAttr ".tgi[17].ni[1].y" 30.275543212890625;
 	setAttr ".tgi[17].ni[1].nvs" 1923;
-	setAttr ".tgi[17].ni[2].x" -550.10406494140625;
-	setAttr ".tgi[17].ni[2].y" 30.275543212890625;
+	setAttr ".tgi[17].ni[2].x" -337.09344482421875;
+	setAttr ".tgi[17].ni[2].y" 50.478591918945312;
 	setAttr ".tgi[17].ni[2].nvs" 1923;
 	setAttr ".tgi[17].ni[3].x" -82.857139587402344;
 	setAttr ".tgi[17].ni[3].y" 73.809524536132812;
@@ -36069,53 +36068,53 @@ connectAttr "groupId129.id" "groupParts24.gi";
 connectAttr "groupId131.id" "groupParts25.gi";
 connectAttr "groupId133.id" "groupParts26.gi";
 connectAttr "groupId135.id" "groupParts27.gi";
-connectAttr "place2dTexture1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
+connectAttr "openPBRSurface1SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
 		;
-connectAttr "openPBRSurface1SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
+connectAttr "place2dTexture1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
 		;
-connectAttr "Tile_Test.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
+connectAttr "Tile_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
 		;
-connectAttr "Tile_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
+connectAttr "Tile_Test.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
 		;
-connectAttr "file2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[1].ni[0].dn"
+connectAttr "file1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[1].ni[0].dn"
 		;
-connectAttr "place2dTexture2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[1].ni[1].dn"
+connectAttr "place2dTexture3.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[1].ni[1].dn"
 		;
-connectAttr "Jade.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[1].ni[2].dn"
+connectAttr "openPBRSurface2SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[1].ni[2].dn"
 		;
-connectAttr "openPBRSurface2SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[1].ni[3].dn"
+connectAttr "file2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[1].ni[3].dn"
 		;
-connectAttr "file1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[1].ni[4].dn"
+connectAttr "Jade.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[1].ni[4].dn"
 		;
-connectAttr "place2dTexture3.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[1].ni[5].dn"
+connectAttr "place2dTexture2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[1].ni[5].dn"
 		;
-connectAttr "wood_texture_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[2].ni[0].dn"
+connectAttr "Wood.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[2].ni[0].dn"
 		;
-connectAttr "Wood.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[2].ni[1].dn"
+connectAttr "wood_texture_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[2].ni[1].dn"
 		;
 connectAttr "openPBRSurface3SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[2].ni[2].dn"
 		;
 connectAttr "place2dTexture4.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[2].ni[3].dn"
 		;
-connectAttr "openPBRSurface4SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[3].ni[0].dn"
+connectAttr "Floor.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[3].ni[0].dn"
 		;
 connectAttr "Floor_wood.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[3].ni[1].dn"
 		;
-connectAttr "place2dTexture5.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[3].ni[2].dn"
+connectAttr "openPBRSurface4SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[3].ni[2].dn"
 		;
-connectAttr "Floor.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[3].ni[3].dn"
+connectAttr "place2dTexture5.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[3].ni[3].dn"
 		;
 connectAttr "openPBRSurface5SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[4].ni[0].dn"
 		;
 connectAttr "Plastic.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[4].ni[1].dn"
 		;
-connectAttr "cabinet_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[5].ni[0].dn"
+connectAttr "Cabinet.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[5].ni[0].dn"
 		;
-connectAttr "Cabinet.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[5].ni[1].dn"
+connectAttr "cabinet_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[5].ni[1].dn"
 		;
-connectAttr "place2dTexture6.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[5].ni[2].dn"
+connectAttr "openPBRSurface6SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[5].ni[2].dn"
 		;
-connectAttr "openPBRSurface6SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[5].ni[3].dn"
+connectAttr "place2dTexture6.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[5].ni[3].dn"
 		;
 connectAttr "openPBRSurface7SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[6].ni[0].dn"
 		;
@@ -36153,31 +36152,31 @@ connectAttr "Clay.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[14].ni[0].d
 		;
 connectAttr "Chrome.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[14].ni[1].dn"
 		;
-connectAttr "aiStandardSurface1SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[14].ni[2].dn"
+connectAttr "aiStandardSurface2SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[14].ni[2].dn"
 		;
-connectAttr "aiStandardSurface2SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[14].ni[3].dn"
+connectAttr "aiStandardSurface1SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[14].ni[3].dn"
 		;
-connectAttr "Landscape.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[15].ni[0].dn"
+connectAttr "landscape_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[15].ni[0].dn"
 		;
-connectAttr "aiStandardSurface3SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[15].ni[1].dn"
+connectAttr "Landscape.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[15].ni[1].dn"
 		;
 connectAttr "Landscape1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[15].ni[2].dn"
 		;
-connectAttr "landscape_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[15].ni[3].dn"
+connectAttr "aiStandardSurface3SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[15].ni[3].dn"
 		;
 connectAttr "Ve.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[16].ni[0].dn"
 		;
-connectAttr "ve_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[16].ni[1].dn"
+connectAttr "place2dTexture7.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[16].ni[1].dn"
 		;
-connectAttr "openPBRSurface15SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[16].ni[2].dn"
+connectAttr "ve_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[16].ni[2].dn"
 		;
-connectAttr "place2dTexture7.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[16].ni[3].dn"
+connectAttr "openPBRSurface15SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[16].ni[3].dn"
 		;
 connectAttr "openPBRSurface16SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[17].ni[0].dn"
 		;
-connectAttr "City_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[17].ni[1].dn"
+connectAttr "place2dTexture8.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[17].ni[1].dn"
 		;
-connectAttr "place2dTexture8.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[17].ni[2].dn"
+connectAttr "City_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[17].ni[2].dn"
 		;
 connectAttr "City.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[17].ni[3].dn"
 		;
